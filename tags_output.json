@@ -1,0 +1,85 @@
+[
+    {
+        "alt_text": "a sneaker with orange, brown, white, and blue colors",
+        "tags": [
+            "shoe",
+            "sneaker",
+            "footwear",
+            "fashion"
+        ],
+        "brand_safety_score": 1,
+        "use_cases": [
+            "product_advertising",
+            "fashion_catalog",
+            "e-commerce_product_image"
+        ],
+        "filename": "img01.jpg"
+    },
+    {
+        "alt_text": "Black and white sneaker with 'WARNING' labels on the tongue and heel",
+        "tags": [
+            "shoe",
+            "sneaker",
+            "black",
+            "white",
+            "warning"
+        ],
+        "brand_safety_score": 1,
+        "use_cases": [
+            "product showcase",
+            "advertising",
+            "fashion"
+        ],
+        "filename": "img02.jpg"
+    },
+    {
+        "alt_text": "a bottle of perfume",
+        "tags": [
+            "perfume",
+            "fragrance",
+            "bottle",
+            "man"
+        ],
+        "brand_safety_score": 1,
+        "use_cases": [
+            "advertising",
+            "product promotion",
+            "e-commerce"
+        ],
+        "filename": "img03.jpg"
+    },
+    {
+        "alt_text": "A bottle of Notes Club Dark Wood Extrait de Parfum on a display stand",
+        "tags": [
+            "perfume",
+            "fragrance",
+            "luxury",
+            "packaging"
+        ],
+        "brand_safety_score": 1,
+        "use_cases": [
+            "advertising",
+            "product showcase",
+            "e-commerce"
+        ],
+        "filename": "img04.jpg"
+    },
+    {
+        "alt_text": "a white leather handbag with gold accents",
+        "tags": [
+            "handbag",
+            "white",
+            "leather",
+            "gold",
+            "fashion",
+            "accessories"
+        ],
+        "brand_safety_score": 1,
+        "use_cases": [
+            "product showcase",
+            "fashion advertisement",
+            "handbag product listing"
+        ],
+        "filename": "img05.jpg"
+    }
+]
